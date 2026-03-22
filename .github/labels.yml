@@ -1,0 +1,36 @@
+# GitHub Labels 定義
+# setup.sh によって自動作成される
+
+# --- エージェント ---
+- name: "agent:copilot"
+  color: "0075ca"
+  description: "Copilot CLIが担当（オンライン時）"
+
+- name: "agent:openclaw"
+  color: "e4e669"
+  description: "OpenClawが担当（オフライン時・自律実行）"
+
+- name: "agent:codex"
+  color: "d93f0b"
+  description: "Codex CLIが担当（特殊用途）"
+
+- name: "agent:gemini"
+  color: "0e8a16"
+  description: "Gemini CLIが担当（特殊用途）"
+
+# --- ステータス ---
+- name: "status:ready"
+  color: "c2e0c6"
+  description: "実行可能な状態"
+
+- name: "status:in-progress"
+  color: "fef2c0"
+  description: "実行中"
+
+- name: "status:review"
+  color: "e99695"
+  description: "PRレビュー待ち（Claude Codeが担当）"
+
+- name: "status:cancelled"
+  color: "eeeeee"
+  description: "要件変更等によりキャンセル"
