@@ -43,7 +43,7 @@ cp plans/_template.md plans/plan_xxx.md
 | ツール | 役割 |
 |--------|------|
 | Claude Code | アーキテクチャ設計・Plan作成・コードレビュー |
-| Copilot CLI | コード生成・実装タスク（オンライン時） |
+| Copilot CLI | コード生成・実装タスク（オンライン時）※従量課金 |
 | OpenClaw (VPS) | 24時間自律エージェント（オフライン時） |
 | Codex CLI | 特殊用途のみ |
 | Gemini CLI | 特殊用途のみ |
